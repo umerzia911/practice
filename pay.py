@@ -6,9 +6,10 @@ try:
 except ValueError:
   print("Error: invalid input")
 if h <= 40:
-  regular = 40 * r
-  print("Pay:", regular)
+   pay = h * r
+   print("Pay:", pay)
 else:
-  overtime = (h - 40)  * (r * 1.5)
-  Pay= regular + overtime
-  print("Your Total Pay is:",Pay)
+   regular = 40 * r
+   overtime = (h - 40)  * (r * 1.5)
+   Pay= regular + overtime
+   print("Your Total Pay is:",Pay)

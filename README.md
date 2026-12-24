@@ -1,6 +1,6 @@
 # Python Practice
 
-My practice code while learning Python. I started with the Python for Everybody course on Coursera.
+My practice code while learning Python.
 
 ## What's inside
 - Small exercises and experiments

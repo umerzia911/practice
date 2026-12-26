@@ -5,9 +5,8 @@ def get_number(prompt, low, high):
        if low <= value <= high:
           return value 
     except ValueError:
-       pass
-    print(f"Enter a Number between {low} & {high}")
-
+           print(f"Enter a Number between {low} & {high}")
+    quit()
 count = get_number("Enter your Total Subjects (1-20): ",1,20)
 
 total_attendence= 0

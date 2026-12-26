@@ -28,7 +28,7 @@ print("\nSubject-wise Attendance")
 for name, percent in results:
     print(f"{name}: {percent:.1f}%")
 
-if x >= 100:
+if x > 100:
   print("\nInvalid Input")
 elif x >= 80:
   print("\nYou will get 10 marks")

@@ -40,4 +40,3 @@ elif x >= 60:
 else:
   print("\nYou Cannot attend your final Exams")
 print("\nYour total Semester Attendence is ",x)
-print("\nSubject-wise Attendance")

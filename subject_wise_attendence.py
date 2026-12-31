@@ -1,3 +1,5 @@
+from datetime import date
+
 def get_number(prompt, low, high):
   while True:
     try:
@@ -29,13 +31,22 @@ for name, percent in results:
     print(f"{name}: {percent:.1f}%")
 
 if x > 100:
-  print("\nInvalid Input")
+  message ="\nInvalid Input"
 elif x >= 80:
-  print("\nYou will get 10 marks")
+  message = "\nYou will get 10 marks"
 elif x >= 70:
-  print("\nYou will get 8 marks")
+  message = "\nYou will get 8 marks"
 elif x >= 60:
-  print("\nYou will get 6 marks")
+  message = "\nYou will get 6 marks"
 else:
-  print("\nYou Cannot attend your final Exams")
+  message = "\nYou Cannot attend your final Exams"
 print("\nYour total Semester Attendence is ",x)
+
+with open("attendance.txt", "a") as f:
+  f.write(f"Date: {date.today()}\n")
+  for name, percent in results:
+    f.write(f"{name}: {percent:.1f}%\n")
+  f.write(f"Total attendance: {overall:.1f}%\n")
+  f.write(f"{message}\n\n")
+
+print("\nSaved to attendance.txt")
